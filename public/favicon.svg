@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" fill="#f03a17"/><path d="M49 16H25L15 48H39L43 36H31L34 28H46z" fill="#121110"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .bg { fill: #f4f4f2; }
+    .frame { stroke: #141414; }
+    .block { fill: #141414; }
+    .cutout { fill: #f4f4f2; }
+
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #141414; }
+      .frame { stroke: #f4f4f2; }
+      .block { fill: #757575; }
+      .cutout { fill: #141414; }
+    }
+  </style>
+
+  
+  <rect width="64" height="64" class="bg" />
+
+  
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke-width="4" class="frame" />
+
+  
+  <rect x="10" y="10" width="44" height="44" class="block" />
+
+  
+  <polygon points="32,16 17,48 47,48" class="cutout" />
+</svg>
