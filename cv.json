@@ -3,24 +3,26 @@
   "site": {
     "url": "https://portfolio-lach.vercel.app",
     "base": "/",
-    "lang": "en",
-    "locale": "en_US",
-    "timeZone": "Europe/London",
+    "lang": "es-AR",
+    "locale": "es_AR",
+    "timeZone": "America/Argentina/Cordoba",
     "favicon": "/favicon.svg",
     "appleTouchIcon": "/apple-touch-icon.png",
     "seo": {
-      "title": "Constructa | A Constructivist Astro Portfolio Theme",
-      "description": "An expressive, agent-friendly Astro portfolio theme. Configure content, navigation, typography, motion, palettes and SEO in one cv.json. Explore the live demo.",
+      "title": "LACh · Luciano A. Chiesa | Branding & Web Designer",
+      "description": "Portfolio de Luciano A. Chiesa (LACh), Branding & Web Designer en el NEA. Identidad visual, sistemas editoriales y sitios web con claridad, carácter y conversión.",
       "keywords": [
-        "Astro theme",
-        "constructivist design",
-        "portfolio template",
-        "agent-friendly",
-        "single-file configuration",
-        "scroll-driven animation"
+        "Branding",
+        "Diseño web",
+        "Identidad visual",
+        "Diseño editorial",
+        "Pauta",
+        "NEA",
+        "Chaco",
+        "Corrientes"
       ],
       "image": "/og.png",
-      "imageAlt": "Constructa: a bold constructivist Astro theme with interleaved typography and a pixel globe.",
+      "imageAlt": "LACh · Luciano A. Chiesa, Branding & Web Designer",
       "twitterHandle": "",
       "noIndex": false
     },
@@ -45,7 +47,7 @@
       "enabled": true,
       "minimumDuration": 1800,
       "maxWait": 6000,
-      "label": "Constructa",
+      "label": "LACh",
       "colors": [
         "#f03a17",
         "#1d4ed8",
@@ -56,100 +58,113 @@
     }
   },
   "basics": {
-    "name": "Alex Morgan",
-    "label": "Designer & Developer",
+    "name": "Luciano A. Chiesa",
+    "label": "Branding & Web Designer",
     "image": "/demo/avatar.svg",
-    "email": "hello@example.com",
+    "email": "luchianochiesa@gmail.com",
+    "phone": "+54 9 362 514-3382",
     "url": "https://portfolio-lach.vercel.app",
-    "summary": "An independent designer and developer exploring the space between clear systems and expressive interfaces. This fictional profile demonstrates the Constructa theme; every word, image, link and section is configurable in one JSON file.",
+    "summary": "Identidad visual, sistemas editoriales y sitios web enfocados en claridad, carácter y conversión.",
     "theme": "red",
     "location": {
-      "address": "London",
-      "city": "London",
-      "countryCode": "GB",
-      "region": "United Kingdom"
+      "address": "Resistencia",
+      "city": "Resistencia",
+      "countryCode": "AR",
+      "region": "NEA · Chaco & Corrientes"
     },
     "profiles": [
       {
-        "network": "GitHub",
-        "icon": "mdi:github",
-        "username": "MiraHikari",
-        "url": "https://github.com/MiraHikari/astro-constructivist"
+        "network": "Behance",
+        "icon": "simple-icons:behance",
+        "username": "LACh_",
+        "url": "https://www.behance.net/LACh_"
       },
       {
-        "network": "Astro",
-        "icon": "simple-icons:astro",
-        "username": "Astro",
-        "url": "https://astro.build"
+        "network": "Behance",
+        "icon": "simple-icons:behance",
+        "username": "MiPorfolio",
+        "url": "https://www.behance.net/MiPorfolio"
       },
       {
-        "network": "Source",
-        "icon": "mdi:code-tags",
-        "username": "Constructa",
-        "url": "https://github.com/MiraHikari/astro-constructivist#readme"
+        "network": "LinkedIn",
+        "icon": "simple-icons:linkedin",
+        "username": "lucianoachiesa",
+        "url": "https://linkedin.com/in/lucianoachiesa"
+      },
+      {
+        "network": "CV web",
+        "icon": "mdi:file-account-outline",
+        "username": "cv-lach.vercel.app",
+        "url": "https://cv-lach.vercel.app/"
+      },
+      {
+        "network": "WhatsApp",
+        "icon": "mdi:whatsapp",
+        "username": "lucianoachiesa",
+        "url": "https://wa.me/5493625143382"
       }
     ],
     "about": {
       "personalInfo": [
         {
-          "label": "Focus",
-          "value": "Design & development"
+          "label": "Foco",
+          "value": "Branding & Web"
         },
         {
-          "label": "Location",
-          "value": "London, UK"
+          "label": "Ubicación",
+          "value": "Resistencia, Chaco · NEA"
         },
         {
-          "label": "Practice",
-          "value": "Independent"
+          "label": "Experiencia",
+          "value": "+15 años"
         },
         {
-          "label": "Approach",
-          "value": "Clarity with character"
+          "label": "Enfoque",
+          "value": "Claridad, carácter y conversión"
         }
       ],
       "traits": [
         {
-          "text": "Turn complex ideas into clear interfaces"
+          "text": "Identidad visual con criterio y carácter"
         },
         {
-          "text": "Treat typography as part of the system"
+          "text": "Sistemas editoriales claros y consistentes"
         },
         {
-          "text": "Prototype early and iterate thoughtfully"
+          "text": "Sitios web pensados para convertir"
         },
         {
-          "text": "Build for keyboard, touch and motion preferences"
+          "text": "Detalle fino, sin perder la chispa humana"
         }
       ],
       "highlights": [
         {
-          "text": "Four fictional case studies to demonstrate the layout"
+          "text": "+15 años de trayectoria en diseño"
         },
         {
-          "text": "One JSON file controls this entire portfolio"
+          "text": "Tres ejes: diseño, web y pauta"
         },
         {
-          "text": "Open-source theme, ready to make your own"
+          "text": "Mirada funcional y estética en cada proyecto"
         },
         {
-          "text": "Original vector demo artwork included"
+          "text": "Base en el NEA, Chaco y Corrientes"
         }
       ],
       "quote": {
-        "text": "Make the useful beautiful, and the beautiful useful.",
+        "text": "Atención al detalle y creatividad para buscar soluciones, tanto funcionales como estéticas, pero sin perder esa chispa que nos hace humanos y propensos al 'error'.",
         "values": [
           {
-            "label": "Observe"
+            "label": "Observar"
           },
           {
-            "label": "Question"
+            "label": "Preguntar"
           },
           {
-            "label": "Make"
+            "label": "Hacer"
           },
           {
-            "label": "Refine"
+            "label": "Pulir"
           }
         ]
       }
@@ -157,37 +172,37 @@
   },
   "hero": {
     "nameLines": [
-      "Alex",
-      "Morgan"
+      "Luciano",
+      "Chiesa"
     ],
-    "role": "Independent designer & developer",
-    "description": "Thoughtful interfaces. Useful systems. A little unexpected.",
-    "location": "London, United Kingdom",
-    "availability": "Available for select collaborations",
+    "role": "Branding & Web Designer",
+    "description": "Identidad, editorial y web con claridad y carácter.",
+    "location": "Resistencia / Corrientes · NEA, Argentina",
+    "availability": "Disponible para proyecto",
     "cta": {
-      "label": "Explore the work",
+      "label": "Ver los trabajos",
       "href": "#projects"
     },
     "metrics": [
       {
-        "value": "04",
-        "label": "Selected projects"
+        "value": "+15",
+        "label": "Años de trayectoria"
       },
       {
         "value": "03",
-        "label": "Disciplines"
+        "label": "Diseño · Web · Pauta"
       },
       {
-        "value": "01",
-        "label": "Independent practice"
+        "value": "NEA",
+        "label": "Chaco & Corrientes"
       },
       {
         "value": "∞",
-        "label": "Ideas to explore"
+        "label": "Ideas por explorar"
       }
     ],
-    "note": "Design with intent. Build for people.",
-    "scrollLabel": "Scroll to unfold",
+    "note": "Detalle, criterio y una chispa humana.",
+    "scrollLabel": "Desplazate para desplegar",
     "typography": {
       "mixed": true,
       "shuffle": true,
@@ -198,16 +213,16 @@
       "autoRotate": true,
       "speed": 0.12,
       "dotSize": 2.2,
-      "latitude": 51.5,
-      "longitude": -0.12,
-      "label": "Based in London. Building everywhere."
+      "latitude": -27.45,
+      "longitude": -58.99,
+      "label": "Con base en el NEA · Chaco & Corrientes"
     },
     "marquee": [
-      "Design & development",
-      "Open source",
-      "Thoughtful systems",
-      "Type & motion",
-      "Independent practice"
+      "Branding",
+      "Diseño web",
+      "Pauta",
+      "Identidad visual",
+      "Diseño editorial"
     ]
   },
   "sections": [
@@ -216,77 +231,77 @@
       "label": "Portfolio",
       "title": "Portfolio",
       "kicker": "",
-      "tagline": "Introduction",
+      "tagline": "Introducción",
       "tone": "paper",
       "nav": false,
       "enabled": true
     },
     {
       "id": "about",
-      "label": "About",
-      "title": "About",
-      "kicker": "The person behind the work",
-      "tagline": "Manifesto",
+      "label": "Sobre mí",
+      "title": "Sobre mí",
+      "kicker": "La persona detrás del trabajo",
+      "tagline": "Manifiesto",
       "tone": "paper",
       "nav": true,
       "enabled": true
     },
     {
       "id": "experience",
-      "label": "Experience",
-      "title": "Experience",
-      "kicker": "Practice, in progress",
-      "tagline": "Service record",
+      "label": "Experiencia",
+      "title": "Experiencia",
+      "kicker": "Práctica en proceso",
+      "tagline": "Historial",
       "tone": "ink",
       "nav": true,
       "enabled": true
     },
     {
       "id": "projects",
-      "label": "Projects",
-      "title": "Selected work",
-      "kicker": "A selection of things made",
-      "tagline": "Case files",
+      "label": "Proyectos",
+      "title": "Trabajos elegidos",
+      "kicker": "Una selección de cosas hechas",
+      "tagline": "Casos",
       "tone": "paper",
       "nav": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "education",
-      "label": "Education",
-      "title": "Education",
-      "kicker": "Always a student",
-      "tagline": "Learning",
+      "label": "Formación",
+      "title": "Formación",
+      "kicker": "Siempre aprendiendo",
+      "tagline": "Aprendizaje",
       "tone": "paper",
       "nav": false,
       "enabled": true
     },
     {
       "id": "skills",
-      "label": "Skills",
-      "title": "Working materials",
-      "kicker": "Tools for the work",
-      "tagline": "Materials",
+      "label": "Habilidades",
+      "title": "Materiales de trabajo",
+      "kicker": "Herramientas para el trabajo",
+      "tagline": "Materiales",
       "tone": "ink",
       "nav": false,
       "enabled": true
     },
     {
       "id": "gallery",
-      "label": "Gallery",
-      "title": "Field notes",
-      "kicker": "Looking outside the screen",
-      "tagline": "Contact sheet",
+      "label": "Galería",
+      "title": "Notas de campo",
+      "kicker": "Mirar fuera de la pantalla",
+      "tagline": "Prueba de contacto",
       "tone": "paper",
       "nav": false,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "contact",
-      "label": "Contact",
-      "title": "Contact",
-      "kicker": "Start a conversation",
-      "tagline": "Transmission",
+      "label": "Contacto",
+      "title": "Contacto",
+      "kicker": "Empezá una conversación",
+      "tagline": "Transmisión",
       "tone": "accent",
       "nav": true,
       "enabled": true
@@ -294,824 +309,538 @@
   ],
   "work": [
     {
-      "name": "Independent Practice",
-      "position": "Designer & Developer",
-      "location": "London",
-      "location_type": "Remote",
-      "url": "https://example.com",
+      "name": "Hey Harvey",
+      "position": "Diseño gráfico/web y supervisión",
       "startDate": "2023-01",
-      "summary": "Example role: bring visual identity, interaction and implementation together. Replace this entry with your own work history.",
+      "summary": "Agencia de marketing. Diseño gráfico y web, supervisión de equipo y piezas para redes.",
       "responsibilities": [
-        "Translate briefs into accessible design systems",
-        "Build and maintain fast static experiences",
-        "Document design decisions for future collaborators"
-      ],
-      "achievements": [
-        "A coherent handoff from exploration to production",
-        "Reduced visual complexity without losing character"
+        "Implementación y desarrollo web",
+        "Supervisión de diseñadores gráficos de MKT Digital",
+        "Creación de piezas RRSS, branding y web",
+        "Edición de fotografías"
       ],
       "skills": {
-        "TypeScript": "simple-icons:typescript",
-        "Astro": "simple-icons:astro",
-        "CSS": "simple-icons:css",
-        "Figma": "simple-icons:figma"
+        "Branding": "mdi:palette",
+        "Web": "mdi:web",
+        "RRSS": "mdi:instagram",
+        "Foto": "mdi:camera-outline"
       }
     },
     {
-      "name": "Form & Function Studio",
-      "position": "Creative Developer",
-      "location": "London",
-      "location_type": "Hybrid",
-      "startDate": "2021-06",
-      "endDate": "2022-12",
-      "summary": "Example role: prototype expressive digital experiences with a multidisciplinary team. This is fictional demo content, not a real employment claim.",
+      "name": "Humana MKT",
+      "position": "Community Manager y Diseño",
+      "startDate": "2022-01",
+      "endDate": "2023-12",
+      "summary": "Dirección de equipo, planificación de calendarios y piezas para redes y web.",
       "responsibilities": [
-        "Prototype scroll-driven interactions",
-        "Connect reusable components to structured content"
-      ],
-      "achievements": [
-        "Delivered documented and reusable interface patterns"
+        "Dirección de equipo (DG, CM y video)",
+        "Planificación de calendarios de contenido",
+        "Creación de piezas RRSS y web",
+        "Edición fotográfica"
       ],
       "skills": {
-        "JavaScript": "simple-icons:javascript",
-        "Vue": "simple-icons:vuedotjs",
-        "Git": "simple-icons:git"
+        "Equipo": "mdi:account-group",
+        "RRSS": "mdi:instagram",
+        "Web": "mdi:web",
+        "Foto": "mdi:camera-outline"
+      }
+    },
+    {
+      "name": "Shock",
+      "position": "Community Manager",
+      "startDate": "2020-01",
+      "endDate": "2022-12",
+      "summary": "Community management, redacción de copies y diseño para redes y web.",
+      "responsibilities": [
+        "Planificación de calendarios",
+        "Seguimiento de cuentas y redacción de copies",
+        "Diseño gráfico para redes y web",
+        "Edición fotográfica"
+      ],
+      "skills": {
+        "Calendarios": "mdi:calendar-month-outline",
+        "Copies": "mdi:pencil-outline",
+        "RRSS": "mdi:instagram",
+        "Foto": "mdi:camera-outline"
+      }
+    },
+    {
+      "name": "Fusion Natural",
+      "position": "DG y Community Manager",
+      "startDate": "2019-01",
+      "endDate": "2020-12",
+      "summary": "Branding, piezas online/offline y contenido para Facebook e Instagram.",
+      "responsibilities": [
+        "Desarrollo de branding",
+        "Piezas online y offline",
+        "Planificación de contenido para Facebook e Instagram"
+      ],
+      "skills": {
+        "Branding": "mdi:palette",
+        "Online/offline": "mdi:printer-outline",
+        "Contenido": "mdi:calendar-month-outline"
+      }
+    },
+    {
+      "name": "Focus. Soluciones Creativas",
+      "position": "Community Manager y Diseño",
+      "startDate": "2018-01",
+      "endDate": "2019-12",
+      "skills": {
+        "CM": "mdi:account-group",
+        "Diseño": "mdi:palette"
+      }
+    },
+    {
+      "name": "Factory Web",
+      "position": "Diseñador Gráfico",
+      "location": "Resistencia, Chaco",
+      "startDate": "2018-01",
+      "endDate": "2018-12",
+      "skills": {
+        "Diseño": "mdi:palette"
+      }
+    },
+    {
+      "name": "Círculo Estudio",
+      "position": "Diseñador Gráfico",
+      "startDate": "2015-01",
+      "endDate": "2017-12",
+      "skills": {
+        "Diseño": "mdi:palette"
+      }
+    },
+    {
+      "name": "Color Jet SRL / El Santafesino / Cartoon Gráfica",
+      "position": "Diseño Gráfico y Pre-prensa",
+      "startDate": "2013-01",
+      "endDate": "2015-12",
+      "skills": {
+        "Diseño": "mdi:palette",
+        "Pre-prensa": "mdi:printer-outline"
+      }
+    },
+    {
+      "name": "FAU-UNNE · ITDAHu / CIADYT y diarios locales",
+      "position": "Becas de Investigación y Redacción",
+      "startDate": "2006-01",
+      "endDate": "2012-12",
+      "skills": {
+        "Investigación": "mdi:magnify",
+        "Redacción": "mdi:pencil-outline"
       }
     }
   ],
   "volunteer": [],
-  "projects": [
-    {
-      "name": "Forma Studio",
-      "description": "A fictional architecture journal exploring how space, type and structure can work together.",
-      "isActive": true,
-      "highlights": [
-        "Editorial grids that adapt to every viewport",
-        "A restrained palette with architectural rhythm",
-        "Keyboard-friendly navigation throughout",
-        "Original vector mockup included with the theme"
-      ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
-      "image": {
-        "url": "/demo/project-forma.svg",
-        "position": "container"
-      }
-    },
-    {
-      "name": "Common Ground",
-      "description": "A concept platform for people who make useful things together. Less interface, more intention.",
-      "isActive": true,
-      "highlights": [
-        "A clear, flexible identity system",
-        "Human-readable content and open layouts",
-        "Progressive enhancement over client-side complexity"
-      ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
-      "image": {
-        "url": "/demo/project-common.svg",
-        "position": "container"
-      }
-    },
-    {
-      "name": "Open Index",
-      "description": "An imagined research library. A place for references, connections and ideas worth keeping.",
-      "isActive": true,
-      "highlights": [
-        "Structured information with room to breathe",
-        "Fast search and carefully considered hierarchy",
-        "A complete example case, not a claimed client project"
-      ],
-      "url": "https://example.com",
-      "github": "https://github.com/MiraHikari/astro-constructivist",
-      "image": {
-        "url": "/demo/project-index.svg",
-        "position": "container"
-      }
-    },
-    {
-      "name": "Fieldwork",
-      "description": "A self-initiated concept archive of color, shape and quiet observations.",
-      "isActive": false,
-      "highlights": [
-        "Art direction without decorative noise",
-        "Responsive image and type compositions",
-        "Original SVG artwork with no remote image dependency"
-      ],
-      "url": "https://example.com",
-      "image": {
-        "url": "/demo/project-fieldwork.svg",
-        "position": "container"
-      }
-    }
-  ],
+  "projects": [],
   "education": [
     {
-      "institution": "Independent Learning",
-      "area": "Design systems & creative development",
-      "studyType": "Ongoing practice",
-      "startDate": "2023-01"
+      "institution": "Aleph Holding",
+      "area": "Publicidad digital",
+      "studyType": "Digital Ad Degree",
+      "startDate": "2022-01",
+      "endDate": "2022-12"
     },
     {
-      "institution": "Example School of Design",
-      "area": "Communication & digital design",
-      "studyType": "Fictional demo qualification",
-      "startDate": "2018-09",
-      "endDate": "2021-06"
-    }
-  ],
-  "certificates": [
+      "institution": "Universidad Nacional del Nordeste (UNNE)",
+      "area": "Diseño Gráfico",
+      "studyType": "Título de grado",
+      "startDate": "2008-01",
+      "endDate": "2012-12"
+    },
     {
-      "name": "Accessible Interface Design",
-      "date": "2025-06",
-      "issuer": "Example learning record"
+      "institution": "Universidad Nacional del Nordeste (UNNE)",
+      "area": "Periodismo",
+      "studyType": "Tecnicatura",
+      "startDate": "2003-01",
+      "endDate": "2009-12"
     }
   ],
+  "certificates": [],
   "awards": [],
   "publications": [],
   "skills": [
     {
-      "name": "HTML",
-      "icon": "simple-icons:html5",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend"
-      ]
-    },
-    {
-      "name": "CSS",
-      "icon": "ri:css3-fill",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Responsive Design"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "icon": "simple-icons:javascript",
+      "name": "Diseño Gráfico Online/Offline",
+      "icon": "mdi:palette",
       "level": "Expert",
-      "category": "Core",
+      "category": "Diseño",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "Full-Stack"
+        "Branding",
+        "Piezas online y offline",
+        "Dirección de arte"
       ]
     },
     {
-      "name": "Tailwind",
-      "icon": "mdi:tailwind",
+      "name": "Implementación Web",
+      "icon": "mdi:web",
       "level": "Intermediate",
-      "category": "Frontend",
+      "category": "Web",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "CSS Framework",
-        "Responsive Design"
+        "Sitios web",
+        "Maquetado",
+        "Contenido"
       ]
     },
     {
-      "name": "TypeScript",
-      "icon": "simple-icons:typescript",
+      "name": "Gestión de Cuentas",
+      "icon": "mdi:account-cog",
+      "level": "Intermediate",
+      "category": "Social",
+      "keywords": [
+        "Administración",
+        "Planificación",
+        "Seguimiento"
+      ]
+    },
+    {
+      "name": "Gestión de Comunidades",
+      "icon": "mdi:account-group",
       "level": "Expert",
-      "category": "Core",
+      "category": "Social",
       "keywords": [
-        "Web Development",
-        "Frontend",
-        "Backend",
-        "JavaScript Superset"
+        "Community management",
+        "Calendarios",
+        "Copies"
       ]
     },
     {
-      "name": "Node",
-      "icon": "ri:nodejs-line",
+      "name": "Motion Graphics RRSS",
+      "icon": "mdi:video-outline",
       "level": "Intermediate",
-      "category": "Backend",
+      "category": "Diseño",
       "keywords": [
-        "Web Development",
-        "Backend",
-        "JavaScript",
-        "Server"
+        "Animación",
+        "Video",
+        "Redes"
       ]
     },
     {
-      "name": "SQL",
-      "icon": "simple-icons:mysql",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Database",
-        "SQL",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "MongoDB",
-      "icon": "simple-icons:mongodb",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Database",
-        "Files",
-        "Data Storage",
-        "Backend"
-      ]
-    },
-    {
-      "name": "Git",
-      "icon": "mdi:git",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
-      ]
-    },
-    {
-      "name": "GitHub",
-      "icon": "mdi:github",
+      "name": "Redacción Creativa",
+      "icon": "mdi:pencil-outline",
       "level": "Expert",
-      "category": "Tooling",
+      "category": "Contenido",
       "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code",
-        "Git"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "icon": "ri:nextjs-line",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
-      "name": "React",
-      "icon": "mdi:react",
-      "level": "Expert",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Vue",
-      "icon": "mdi:vuejs",
-      "level": "Intermediate",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "JavaScript Library",
-        "UI"
-      ]
-    },
-    {
-      "name": "Docker",
-      "icon": "mdi:docker",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Virtual Environments",
-        "Backend"
-      ]
-    },
-    {
-      "name": "NestJS",
-      "icon": "simple-icons:nestjs",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "IOC"
-      ]
-    },
-    {
-      "name": "Vite",
-      "icon": "simple-icons:vite",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "Build Tool"
-      ]
-    },
-    {
-      "name": "WordPress",
-      "icon": "ri:wordpress-fill",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "PHP",
-        "Full-Stack",
-        "Frontend"
-      ]
-    },
-    {
-      "name": "Golang",
-      "icon": "simple-icons:go",
-      "level": "Beginner",
-      "category": "Core",
-      "keywords": [
-        "Backend",
-        "Cloud Services"
-      ]
-    },
-    {
-      "name": "Astro",
-      "icon": "simple-icons:astro",
-      "level": "Expert",
-      "category": "Frontend",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "SSR",
-        "Static Generation",
-        "Multiple Themes"
-      ]
-    },
-    {
-      "name": "PHP",
-      "icon": "simple-icons:php",
-      "level": "Intermediate",
-      "category": "Core",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "Full-Stack"
-      ]
-    },
-    {
-      "name": "Nginx",
-      "icon": "simple-icons:nginx",
-      "level": "Intermediate",
-      "category": "Backend",
-      "keywords": [
-        "Web Development",
-        "Backend",
-        "Web Server"
-      ]
-    },
-    {
-      "name": "Tauri",
-      "icon": "simple-icons:tauri",
-      "level": "Intermediate",
-      "category": "Other",
-      "keywords": [
-        "Desktop Apps",
-        "Rust",
-        "WebView",
-        "Cross-Platform"
-      ]
-    },
-    {
-      "name": "Rust",
-      "icon": "simple-icons:rust",
-      "level": "Intermediate",
-      "category": "Core",
-      "keywords": [
-        "Desktop Apps",
-        "WebView",
-        "Systems Programming",
-        "High Performance"
-      ]
-    },
-    {
-      "name": "Socket.IO",
-      "icon": "simple-icons:socketdotio",
-      "level": "Beginner",
-      "category": "Backend",
-      "keywords": [
-        "Real-Time Communication",
-        "Websocket"
-      ]
-    },
-    {
-      "name": "Electron",
-      "icon": "simple-icons:electron",
-      "level": "Beginner",
-      "category": "Other",
-      "keywords": [
-        "Desktop Apps",
-        "WebView"
-      ]
-    },
-    {
-      "name": "Shell",
-      "icon": "simple-icons:shell",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Scripting",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Linux",
-      "icon": "simple-icons:linux",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "OS",
-        "Scripting",
-        "Automation"
-      ]
-    },
-    {
-      "name": "Vercel",
-      "icon": "simple-icons:vercel",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Static Site Hosting"
-      ]
-    },
-    {
-      "name": "Netlify",
-      "icon": "simple-icons:netlify",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Static Site Hosting"
-      ]
-    },
-    {
-      "name": "Tencent Cloud",
-      "icon": "mdi:cloud-outline",
-      "level": "Intermediate",
-      "category": "Tooling",
-      "keywords": [
-        "Cloud Services"
-      ]
-    },
-    {
-      "name": "Cloudflare Edge Functions",
-      "icon": "simple-icons:cloudflare",
-      "level": "Expert",
-      "category": "Tooling",
-      "keywords": [
-        "Serverless",
-        "Edge Computing"
+        "Copies",
+        "Contenido",
+        "Edición"
       ]
     }
   ],
   "languages": [
     {
-      "language": "English",
-      "fluency": "Native"
+      "language": "Español",
+      "fluency": "Nativo"
     },
     {
-      "language": "French",
-      "fluency": "Conversational"
+      "language": "Inglés",
+      "fluency": "Intermedio / Conversacional"
     }
   ],
   "interests": [
     {
-      "name": "Visual culture",
+      "name": "Cultura visual",
       "keywords": [
-        "Typography",
-        "Architecture",
-        "Photography"
+        "Diseño",
+        "UX/UI",
+        "Tipografías"
       ]
     }
   ],
   "references": [],
   "images": {
-    "intro": "A fictional field notebook of color, geometry and form. Original vector compositions, included with the theme.",
-    "list": [
-      {
-        "image": "/demo/study-01.svg",
-        "alt": "Abstract vermilion circle above a dark horizon",
-        "desc": "Study 01 / Horizon"
-      },
-      {
-        "image": "/demo/study-02.svg",
-        "alt": "Overlapping architectural arches in cream and blue",
-        "desc": "Study 02 / Aperture"
-      },
-      {
-        "image": "/demo/study-03.svg",
-        "alt": "A typographic grid in warm gray and acid yellow",
-        "desc": "Study 03 / Rhythm"
-      },
-      {
-        "image": "/demo/study-04.svg",
-        "alt": "Geometric stair forms on terracotta paper",
-        "desc": "Study 04 / Ascent"
-      }
-    ]
+    "intro": "Un cuaderno de campo ficticio sobre color, geometría y forma. Composiciones vectoriales originales, incluidas con el tema.",
+    "list": []
   },
   "ui": {
-    "site.tagline": "Considered type. Honest structure. Made for the web.",
-    "site.skip": "Skip to content",
-    "site.index": "Index",
-    "site.openIndex": "Open the section index",
-    "site.navigation": "Section navigation",
-    "site.sectionIndex": "Section index",
-    "site.backToTop": "Back to top",
-    "site.profiles": "Profiles",
-    "site.themeCredit": "Built with Constructa",
-    "site.themeDescription": "A constructivist Astro theme. One file. Entirely yours.",
-    "site.print": "Print / PDF",
-    "site.attribution": "Constructa theme demo. Alex Morgan and the projects shown are fictional.",
-    "footer.contact": "Contact",
-    "footer.elsewhere": "Elsewhere",
-    "footer.colophon": "Colophon",
-    "footer.index": "Index",
-    "footer.type": "Type: Anton, Space Grotesk, Instrument Serif, JetBrains Mono.",
-    "footer.build": "Build: Astro, GSAP, Lenis, TypeScript.",
-    "footer.grid": "Grid: twelve columns, considered type, one signal.",
-    "footer.rights": "Demo content for the Constructa theme",
-    "hero.reroll": "Remix the type",
-    "hero.pause": "Pause globe rotation",
-    "hero.play": "Resume globe rotation",
-    "hero.globe": "Pixel globe: a rotating view of the world",
-    "hero.globeHint": "Drag to rotate",
-    "common.close": "Close",
-    "common.current": "Current",
-    "common.completed": "Completed",
-    "common.present": "Present",
-    "common.now": "Now",
-    "common.previous": "Previous",
-    "common.next": "Next",
-    "common.source": "Source",
-    "common.noPreview": "No preview",
-    "common.highlights": "Highlights",
-    "common.directLine": "Direct line",
-    "common.location": "Location",
-    "common.localTime": "Local time",
-    "common.copy": "Copy",
-    "common.backToTop": "Back to top",
+    "site.tagline": "Tipografía pensada. Estructura honesta. Hecho para la web.",
+    "site.skip": "Ir al contenido",
+    "site.index": "Índice",
+    "site.openIndex": "Abrir el índice de secciones",
+    "site.navigation": "Navegación por secciones",
+    "site.sectionIndex": "Índice de secciones",
+    "site.backToTop": "Volver arriba",
+    "site.profiles": "Perfiles",
+    "site.themeCredit": "Hecho con Constructa",
+    "site.themeDescription": "Un tema Astro constructivista. Un archivo. Todo tuyo.",
+    "site.print": "Imprimir / PDF",
+    "site.attribution": "Sitio de ©LACh",
+    "footer.contact": "Contacto",
+    "footer.elsewhere": "Otros lados",
+    "footer.colophon": "Colofón",
+    "footer.index": "Índice",
+    "footer.type": "Tipografía: Anton, Space Grotesk, Instrument Serif, JetBrains Mono.",
+    "footer.build": "Desarrollo: Astro, GSAP, Lenis, TypeScript.",
+    "footer.grid": "Grilla: doce columnas, tipografía pensada, una sola señal.",
+    "footer.rights": "LACh",
+    "hero.reroll": "Remezclar tipografía",
+    "hero.pause": "Pausar la rotación del globo",
+    "hero.play": "Reanudar la rotación del globo",
+    "hero.globe": "Globo de píxeles: una vista giratoria del mundo",
+    "hero.globeHint": "Arrastrá para girar",
+    "common.close": "Cerrar",
+    "common.current": "Actual",
+    "common.completed": "Finalizado",
+    "common.present": "Presente",
+    "common.now": "Ahora",
+    "common.previous": "Anterior",
+    "common.next": "Siguiente",
+    "common.source": "Código",
+    "common.noPreview": "Sin vista previa",
+    "common.highlights": "Destacados",
+    "common.directLine": "Línea directa",
+    "common.location": "Ubicación",
+    "common.localTime": "Hora local",
+    "common.copy": "Copiar",
+    "common.backToTop": "Volver arriba",
     "common.email": "Email",
-    "common.phone": "Phone",
-    "common.website": "Website",
-    "common.live": "Live",
-    "common.archived": "Archived",
-    "common.archive": "Archive",
-    "common.case": "Case",
-    "common.caseFile": "Case file",
-    "common.visitProject": "Visit project",
-    "common.openImage": "Open image",
-    "common.imageLabel": "Open image: {name}",
-    "common.sourceLabel": "Source: {name}",
-    "common.caseLabel": "Open case file: {name}",
-    "common.previewLabel": "{name} project preview",
-    "common.viewImage": "view image",
-    "common.select": "select",
-    "common.open": "open",
-    "common.exit": "exit",
-    "common.toggle": "toggle",
-    "common.unavailable": "n/a",
-    "cursor.view": "View",
-    "cursor.open": "Open",
-    "cursor.drag": "Drag",
-    "cursor.visit": "Visit",
+    "common.phone": "Teléfono",
+    "common.website": "Sitio web",
+    "common.live": "En vivo",
+    "common.archived": "Archivado",
+    "common.archive": "Archivo",
+    "common.case": "Caso",
+    "common.caseFile": "Caso",
+    "common.visitProject": "Ver el proyecto",
+    "common.openImage": "Abrir imagen",
+    "common.imageLabel": "Abrir imagen: {name}",
+    "common.sourceLabel": "Código: {name}",
+    "common.caseLabel": "Abrir el caso: {name}",
+    "common.previewLabel": "Vista previa del proyecto {name}",
+    "common.viewImage": "ver imagen",
+    "common.select": "elegir",
+    "common.open": "abrir",
+    "common.exit": "salir",
+    "common.toggle": "alternar",
+    "common.unavailable": "s/d",
+    "cursor.view": "Ver",
+    "cursor.open": "Abrir",
+    "cursor.drag": "Arrastrá",
+    "cursor.visit": "Visitar",
     "cursor.mail": "Mail",
-    "section.continue": "Continue the story",
-    "about.facts": "Facts",
-    "about.traits": "Traits",
-    "about.intro": "A mind in motion",
-    "about.manifestoFirst": "Curiosity in.",
-    "about.manifestoMiddle": "Useful things",
-    "about.manifestoLast": "out.",
-    "about.note": "A fictional profile. A fully working theme.",
-    "about.principle": "Operating principle",
-    "about.values": "Values",
-    "about.method": "Working method",
-    "about.record": "Record",
-    "about.signals": "Selected signals",
-    "about.languages": "Languages",
-    "about.interests": "Interests",
-    "about.references": "References",
-    "about.publications": "Publications",
-    "about.requestReference": "Request a reference",
+    "section.continue": "Continuá la historia",
+    "about.facts": "Datos",
+    "about.traits": "Rasgos",
+    "about.intro": "Una mente en movimiento",
+    "about.manifestoFirst": "Entra la curiosidad.",
+    "about.manifestoMiddle": "Cosas útiles",
+    "about.manifestoLast": "salen.",
+    "about.note": "Identidad, editorial y web con una mirada propia.",
+    "about.principle": "Principio de trabajo",
+    "about.values": "Valores",
+    "about.method": "Método de trabajo",
+    "about.record": "Historial",
+    "about.signals": "Señales elegidas",
+    "about.languages": "Idiomas",
+    "about.interests": "Intereses",
+    "about.references": "Referencias",
+    "about.publications": "Publicaciones",
+    "about.requestReference": "Pedir una referencia",
     "experience.roles": "Roles",
-    "experience.intro": "From ideas to working systems",
-    "experience.statement": "Ship the whole system, not just the surface.",
-    "experience.openRecord": "Open full record",
-    "experience.closeRecord": "Close full record",
-    "experience.responsibilities": "Responsibilities",
-    "experience.achievements": "Achievements",
-    "experience.stackLabel": "{name} tech stack",
-    "education.schools": "Schools",
-    "education.score": "Score",
-    "education.courses": "Courses",
-    "education.certificates": "Certificates",
-    "education.intro": "Formal record",
-    "education.statementFirst": "Learn deliberately.",
-    "education.statementLast": "Build continuously.",
-    "education.note": "A record of learning, not a finish line.",
-    "education.certification": "Certification",
-    "education.certified": "Certified",
-    "education.records": "Records",
-    "education.certificate": "Certificate",
-    "education.issuer": "Issuer",
-    "education.issued": "Issued",
-    "education.verify": "Verify credential",
-    "education.asideTitle": "Plate note",
-    "education.aside": "Education supplies the frame; practice supplies the proof.",
-    "projects.cases": "Cases",
-    "projects.index": "Index of works",
-    "projects.select": "Select a case",
-    "projects.selected": "Selected work",
-    "projects.explore": "Scroll to explore",
-    "projects.navigation": "Choose a project",
-    "case.closeLabel": "Close case file",
-    "case.hint": "Esc to close · ← → to browse",
+    "experience.intro": "De las ideas a sistemas que funcionan",
+    "experience.statement": "Entregá el sistema completo, no solo la superficie.",
+    "experience.openRecord": "Ver trayectoria completa",
+    "experience.closeRecord": "Cerrar trayectoria",
+    "experience.responsibilities": "Responsabilidades",
+    "experience.achievements": "Logros",
+    "experience.stackLabel": "Stack técnico de {name}",
+    "education.schools": "Escuelas",
+    "education.score": "Promedio",
+    "education.courses": "Cursos",
+    "education.certificates": "Certificados",
+    "education.intro": "Historial formal",
+    "education.statementFirst": "Aprendé con método.",
+    "education.statementLast": "Construí sin parar.",
+    "education.note": "Un recorrido de aprendizaje, no una meta.",
+    "education.certification": "Certificación",
+    "education.certified": "Certificado",
+    "education.records": "Registros",
+    "education.certificate": "Certificado",
+    "education.issuer": "Emisor",
+    "education.issued": "Emitido",
+    "education.verify": "Verificar credencial",
+    "education.asideTitle": "Nota de lámina",
+    "education.aside": "La formación da el marco; la práctica da la prueba.",
+    "projects.cases": "Casos",
+    "projects.index": "Índice de trabajos",
+    "projects.select": "Elegí un caso",
+    "projects.selected": "Trabajos elegidos",
+    "projects.explore": "Desplazate para explorar",
+    "projects.navigation": "Elegí un proyecto",
+    "case.closeLabel": "Cerrar el caso",
+    "case.hint": "Esc para cerrar · ← → para navegar",
     "case.figure": "Fig.",
-    "case.previous": "Prev case",
-    "case.next": "Next case",
-    "case.previousLabel": "Previous case: {name}",
-    "case.nextLabel": "Next case: {name}",
-    "skills.skills": "Skills",
-    "skills.groups": "Groups",
-    "skills.intro": "Working materials",
-    "skills.statement": "The stack is a set of tools, not a personality.",
-    "skills.note": "Levels describe working fluency. Filter the board to inspect a discipline.",
-    "skills.filterLabel": "Filter skills by category",
-    "skills.all": "All",
-    "skills.other": "Other",
-    "skills.allCategories": "all categories",
-    "skills.categoryStatus": "{category} skills",
-    "skills.status": "{count} {category} shown",
-    "skills.expert": "Expert",
-    "skills.intermediate": "Intermediate",
-    "skills.beginner": "Beginner",
-    "skills.entries": "entries",
-    "skills.categories": "categories",
-    "skills.inventory": "Machine-readable inventory",
-    "skills.footnote": "The board is the raw material. The case files are the evidence.",
-    "gallery.frames": "Frames",
-    "gallery.empty": "No images in this collection.",
-    "gallery.intro": "Field notes",
-    "gallery.statementFirst": "Life,",
-    "gallery.statementLast": "not pixels.",
-    "gallery.viewLabel": "Gallery view",
-    "gallery.board": "Board",
-    "gallery.strip": "Strip",
-    "gallery.previous": "Previous images",
-    "gallery.next": "Next images",
-    "gallery.boardLabel": "Contact sheet board",
-    "gallery.boardFirst": "Outside",
-    "gallery.boardLast": "the grid.",
-    "gallery.boardHint": "Drag prints · Click to enlarge",
-    "gallery.reset": "Reset layout",
-    "gallery.stripLabel": "Contact sheet, scroll horizontally",
-    "gallery.enlarge": "Enlarge",
-    "gallery.stripHint": "Drag · Arrow keys · Click to enlarge",
-    "gallery.resetStatus": "Prints returned to their starting positions.",
-    "gallery.boardStatus": "Board view. Drag prints or use arrow keys to move a focused print.",
-    "gallery.stripStatus": "Strip view. Scroll horizontally to browse every image.",
-    "gallery.printLabel": "Move print {number}: {caption}",
-    "gallery.printMoved": "Print {number} moved.",
-    "contact.profiles": "Profiles",
-    "contact.direct": "Direct",
-    "contact.intro": "Good things start with a conversation",
-    "contact.statementFirst": "Let's make",
-    "contact.statementMiddle": "something",
-    "contact.statementLast": "matter.",
-    "contact.copyLabel": "Copy {email} to clipboard",
-    "contact.copied": "Copied",
-    "contact.selected": "Selected",
-    "contact.copyManually": "Copy manually",
-    "contact.copyFailed": "Copy failed",
-    "contact.note": "This is the Constructa theme demo. Replace this address and every line of copy in cv.json.",
-    "contact.details": "Contact details",
-    "contact.seal": "Open to conversation",
-    "contact.statusLabel": "Status",
-    "contact.status": "Open to collaboration",
-    "contact.statusNote": "A fictional designer profile showing what your portfolio can become.",
-    "contact.elsewhere": "Elsewhere / Profiles",
-    "contact.channels": "channels",
-    "contact.end": "End of dossier",
-    "contact.poster": "Make your own poster",
-    "index.closeLabel": "Close the section index",
-    "index.find": "Find",
-    "index.placeholder": "Search sections, cases, skills, links…",
-    "index.shortcutHint": "opens anywhere",
-    "index.navigation": "Navigation",
-    "index.title": "Index",
-    "index.note": "One continuous document. Jump to a record or write directly.",
-    "index.sectionsLabel": "All sections",
-    "index.sections": "Sections",
-    "index.cases": "Case files",
-    "index.skills": "Skills",
+    "case.previous": "Caso anterior",
+    "case.next": "Caso siguiente",
+    "case.previousLabel": "Caso anterior: {name}",
+    "case.nextLabel": "Caso siguiente: {name}",
+    "skills.skills": "Habilidades",
+    "skills.groups": "Grupos",
+    "skills.intro": "Materiales de trabajo",
+    "skills.statement": "El stack es un conjunto de herramientas, no una personalidad.",
+    "skills.note": "Los niveles reflejan soltura de trabajo. Filtrá el tablero para ver una disciplina.",
+    "skills.filterLabel": "Filtrar habilidades por categoría",
+    "skills.all": "Todas",
+    "skills.other": "Otros",
+    "skills.allCategories": "todas las categorías",
+    "skills.categoryStatus": "Habilidades: {category}",
+    "skills.status": "Mostrando {count} · {category}",
+    "skills.expert": "Experto",
+    "skills.intermediate": "Intermedio",
+    "skills.beginner": "Inicial",
+    "skills.entries": "entradas",
+    "skills.categories": "categorías",
+    "skills.inventory": "Inventario legible por máquinas",
+    "skills.footnote": "El tablero es la materia prima. Los casos son la evidencia.",
+    "gallery.frames": "Imágenes",
+    "gallery.empty": "No hay imágenes en esta colección.",
+    "gallery.intro": "Notas de campo",
+    "gallery.statementFirst": "La vida,",
+    "gallery.statementLast": "no los píxeles.",
+    "gallery.viewLabel": "Vista de galería",
+    "gallery.board": "Tablero",
+    "gallery.strip": "Tira",
+    "gallery.previous": "Imágenes anteriores",
+    "gallery.next": "Imágenes siguientes",
+    "gallery.boardLabel": "Tablero de pruebas de contacto",
+    "gallery.boardFirst": "Fuera",
+    "gallery.boardLast": "de la grilla.",
+    "gallery.boardHint": "Arrastrá las copias · Clic para ampliar",
+    "gallery.reset": "Restablecer diseño",
+    "gallery.stripLabel": "Prueba de contacto, deslizá en horizontal",
+    "gallery.enlarge": "Ampliar",
+    "gallery.stripHint": "Arrastrá · Flechas · Clic para ampliar",
+    "gallery.resetStatus": "Las copias volvieron a su posición inicial.",
+    "gallery.boardStatus": "Vista de tablero. Arrastrá las copias o usá las flechas para mover la que tiene foco.",
+    "gallery.stripStatus": "Vista de tira. Deslizá en horizontal para ver todas las imágenes.",
+    "gallery.printLabel": "Mover la copia {number}: {caption}",
+    "gallery.printMoved": "Copia {number} movida.",
+    "contact.profiles": "Perfiles",
+    "contact.direct": "Directo",
+    "contact.intro": "Lo bueno empieza con una charla",
+    "contact.statementFirst": "Hagamos que",
+    "contact.statementMiddle": "algo",
+    "contact.statementLast": "importe.",
+    "contact.copyLabel": "Copiar {email} al portapapeles",
+    "contact.copied": "Copiado",
+    "contact.selected": "Seleccionado",
+    "contact.copyManually": "Copiar a mano",
+    "contact.copyFailed": "No se pudo copiar",
+    "contact.note": "Contame qué tenés en mente y vemos por dónde empezar.",
+    "contact.details": "Datos de contacto",
+    "contact.seal": "Abierto a conversar",
+    "contact.statusLabel": "Estado",
+    "contact.status": "Disponible para proyecto",
+    "contact.statusNote": "Abierto a proyectos de identidad, diseño editorial y web.",
+    "contact.elsewhere": "Otros lados / Perfiles",
+    "contact.channels": "canales",
+    "contact.end": "Fin del dossier",
+    "contact.poster": "Armá tu propio póster",
+    "index.closeLabel": "Cerrar el índice de secciones",
+    "index.find": "Buscar",
+    "index.placeholder": "Buscá secciones, casos, habilidades, links…",
+    "index.shortcutHint": "abre en cualquier lado",
+    "index.navigation": "Navegación",
+    "index.title": "Índice",
+    "index.note": "Un documento continuo. Saltá a una sección o escribí directamente.",
+    "index.sectionsLabel": "Todas las secciones",
+    "index.sections": "Secciones",
+    "index.cases": "Casos",
+    "index.skills": "Habilidades",
     "index.links": "Links",
-    "index.skill": "Skill",
-    "index.empty": "No section, case, skill, or link matches that query.",
-    "index.elsewhere": "Elsewhere",
-    "index.print": "Print room",
-    "index.compactPrint": "Compact CV",
-    "index.posterPrint": "Poster A4",
-    "index.colophon": "Colophon",
-    "index.noResults": "No results",
-    "index.result": "result",
-    "index.results": "results",
-    "print.issue": "Portfolio / Print edition",
-    "print.tagline": "Design with intent. Build for people.",
-    "print.colophon": "Set in Anton · Space Grotesk · JetBrains Mono",
-    "poster.eyebrow": "Studio / Print edition",
-    "poster.title": "Poster studio",
-    "poster.meta": "1200 × 1600 · Seeded geometry",
-    "poster.closeLabel": "Close the poster studio",
-    "poster.pending": "Composing poster…",
-    "poster.seedHint": "Reprint composes a new seed",
-    "poster.formatHint": "1200 × 1600 · SVG / PNG · Esc to close",
-    "poster.reprint": "Reprint",
-    "poster.downloadSvg": "Download SVG",
-    "poster.downloadPng": "Download PNG",
-    "poster.sheetTitle": "Constructivist dossier · 1200 × 1600",
-    "poster.print": "Print",
-    "poster.seed": "Seed",
+    "index.skill": "Habilidad",
+    "index.empty": "Ninguna sección, caso, habilidad o link coincide con la búsqueda.",
+    "index.elsewhere": "Otros lados",
+    "index.print": "Sala de impresión",
+    "index.compactPrint": "CV compacto",
+    "index.posterPrint": "Póster A4",
+    "index.colophon": "Colofón",
+    "index.noResults": "Sin resultados",
+    "index.result": "resultado",
+    "index.results": "resultados",
+    "print.issue": "Portfolio / Edición impresa",
+    "print.tagline": "Diseñá con intención. Construí para las personas.",
+    "print.colophon": "Compuesto en Anton · Space Grotesk · JetBrains Mono",
+    "poster.eyebrow": "Estudio / Edición impresa",
+    "poster.title": "Estudio de pósters",
+    "poster.meta": "1200 × 1600 · Geometría con semilla",
+    "poster.closeLabel": "Cerrar el estudio de pósters",
+    "poster.pending": "Componiendo el póster…",
+    "poster.seedHint": "Reimprimir genera una nueva semilla",
+    "poster.formatHint": "1200 × 1600 · SVG / PNG · Esc para cerrar",
+    "poster.reprint": "Reimprimir",
+    "poster.downloadSvg": "Descargar SVG",
+    "poster.downloadPng": "Descargar PNG",
+    "poster.sheetTitle": "Dossier constructivista · 1200 × 1600",
+    "poster.print": "Imprimir",
+    "poster.seed": "Semilla",
     "poster.portfolio": "Portfolio",
-    "poster.description": "Seeded poster in the current palette. {label}. {email}.",
-    "poster.edition": "Open edition",
-    "poster.alt": "{name} · constructivist poster, seed {seed}",
-    "poster.ready": "Poster ready. Reprint to compose another edition.",
-    "poster.reprinted": "Reprinted · seed {seed}",
-    "poster.pngPending": "Preparing PNG…",
-    "poster.pngReady": "PNG saved · seed {seed}",
-    "poster.pngFailed": "PNG export failed. Download the SVG instead.",
-    "poster.svgReady": "SVG saved · seed {seed}",
-    "poster.svgPending": "Preparing SVG…",
-    "poster.svgFailed": "SVG export failed. Try reprinting the poster.",
-    "poster.unavailable": "Poster generation is unavailable.",
-    "lightbox.label": "Image archive viewer",
-    "lightbox.archive": "Archive",
-    "lightbox.gallery": "Gallery",
-    "lightbox.projects": "Projects",
-    "lightbox.closeLabel": "Close image viewer",
-    "lightbox.hint": "Esc to close · ← → to browse",
-    "lightbox.previousLabel": "Previous image",
-    "lightbox.nextLabel": "Next image",
-    "lightbox.previous": "Prev",
-    "theme.paletteLabel": "Color palette",
-    "theme.darkLabel": "Switch to dark mode",
-    "theme.lightLabel": "Switch to light mode",
-    "theme.red": "Signal",
-    "theme.pink": "Rose",
-    "theme.orange": "Ember",
-    "theme.cyber": "Acid",
-    "theme.green": "Field",
-    "theme.blue": "Cobalt",
-    "blueprint.title": "Spec",
-    "blueprint.hint": "Design inspection. Press G to toggle.",
-    "blueprint.heading": "Design inspection",
-    "blueprint.closeLabel": "Exit design inspection",
+    "poster.description": "Póster generado con la paleta actual. {label}. {email}.",
+    "poster.edition": "Edición abierta",
+    "poster.alt": "{name} · póster constructivista, semilla {seed}",
+    "poster.ready": "Póster listo. Reimprimí para crear otra edición.",
+    "poster.reprinted": "Reimpreso · semilla {seed}",
+    "poster.pngPending": "Preparando el PNG…",
+    "poster.pngReady": "PNG guardado · semilla {seed}",
+    "poster.pngFailed": "No se pudo exportar el PNG. Descargá el SVG.",
+    "poster.svgReady": "SVG guardado · semilla {seed}",
+    "poster.svgPending": "Preparando el SVG…",
+    "poster.svgFailed": "No se pudo exportar el SVG. Probá reimprimir el póster.",
+    "poster.unavailable": "La generación de pósters no está disponible.",
+    "lightbox.label": "Visor del archivo de imágenes",
+    "lightbox.archive": "Archivo",
+    "lightbox.gallery": "Galería",
+    "lightbox.projects": "Proyectos",
+    "lightbox.closeLabel": "Cerrar el visor de imágenes",
+    "lightbox.hint": "Esc para cerrar · ← → para navegar",
+    "lightbox.previousLabel": "Imagen anterior",
+    "lightbox.nextLabel": "Imagen siguiente",
+    "lightbox.previous": "Ant.",
+    "theme.paletteLabel": "Paleta de colores",
+    "theme.darkLabel": "Cambiar a modo oscuro",
+    "theme.lightLabel": "Cambiar a modo claro",
+    "theme.red": "Señal",
+    "theme.pink": "Rosa",
+    "theme.orange": "Brasa",
+    "theme.cyber": "Ácido",
+    "theme.green": "Campo",
+    "theme.blue": "Cobalto",
+    "blueprint.title": "Ficha",
+    "blueprint.hint": "Inspección de diseño. Presioná G para alternar.",
+    "blueprint.heading": "Inspección de diseño",
+    "blueprint.closeLabel": "Salir de la inspección de diseño",
     "blueprint.viewport": "Viewport",
     "blueprint.scroll": "Scroll",
-    "blueprint.section": "Section",
-    "blueprint.grid": "Grid",
-    "blueprint.palette": "Palette",
-    "blueprint.mode": "Mode",
-    "blueprint.type": "Type",
+    "blueprint.section": "Sección",
+    "blueprint.grid": "Grilla",
+    "blueprint.palette": "Paleta",
+    "blueprint.mode": "Modo",
+    "blueprint.type": "Tipo",
     "blueprint.breakpoint": "Breakpoint",
     "blueprint.shell": "Shell / 12 col",
-    "blueprint.light": "Light",
-    "blueprint.dark": "Dark",
-    "blueprint.small": "Small",
-    "blueprint.medium": "Medium",
-    "blueprint.large": "Large",
-    "blueprint.extraLarge": "Extra large",
-    "blueprint.breakpointWide": "80 rem + / wide",
-    "blueprint.breakpointDesktop": "64-80 rem / desktop",
+    "blueprint.light": "Claro",
+    "blueprint.dark": "Oscuro",
+    "blueprint.small": "Chico",
+    "blueprint.medium": "Mediano",
+    "blueprint.large": "Grande",
+    "blueprint.extraLarge": "Extra grande",
+    "blueprint.breakpointWide": "80 rem + / amplio",
+    "blueprint.breakpointDesktop": "64-80 rem / escritorio",
     "blueprint.breakpointTablet": "48-64 rem / tablet",
-    "blueprint.breakpointMobile": "< 48 rem / mobile",
-    "blueprint.offPage": "Off page",
-    "blueprint.gridReadout": "{columns} col / {gutter} px gutter",
-    "loader.loading": "Assembling the page",
-    "loader.fonts": "Setting the type",
-    "loader.ready": "Composition ready",
-    "loader.enter": "Enter site",
-    "story.top": "Everything starts with a point of view.",
-    "story.about": "A point of view becomes a way of working.",
-    "story.experience": "Ideas become practice.",
-    "story.projects": "Practice takes its final form.",
-    "story.education": "Every finished form starts another question.",
-    "story.skills": "The materials behind the work.",
-    "story.gallery": "A different way of looking.",
-    "story.contact": "A good conversation changes the shape of things."
+    "blueprint.breakpointMobile": "< 48 rem / móvil",
+    "blueprint.offPage": "Fuera de página",
+    "blueprint.gridReadout": "{columns} col / {gutter} px de separación",
+    "loader.loading": "Armando la página",
+    "loader.fonts": "Componiendo la tipografía",
+    "loader.ready": "Composición lista",
+    "loader.enter": "Entrar al sitio",
+    "story.top": "Todo empieza con un punto de vista.",
+    "story.about": "Un punto de vista se vuelve una forma de trabajar.",
+    "story.experience": "Las ideas se vuelven práctica.",
+    "story.projects": "La práctica toma su forma final.",
+    "story.education": "Cada forma terminada abre otra pregunta.",
+    "story.skills": "Los materiales detrás del trabajo.",
+    "story.gallery": "Otra forma de mirar.",
+    "story.contact": "Una buena conversación cambia la forma de las cosas."
   }
 }

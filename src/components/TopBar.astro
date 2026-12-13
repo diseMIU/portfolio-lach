@@ -1,18 +1,39 @@
 ---
-import ConstructionMark from '@/components/ConstructionMark.astro'
 import ThemeSwitch from '@/components/ui/ThemeSwitch.astro'
 import { cv } from '@/data/cv'
-import { allSections, sectionLinks, site, text } from '@/data/site'
+import { allSections, asset, sectionLinks, site, text } from '@/data/site'
 
 const { name } = cv.basics
 const [firstName, ...rest] = name.trim().split(/\s+|(?<=[a-z])(?=[A-Z])/)
 const lastName = rest.join('')
 const navigation = sectionLinks.filter(link => link.nav)
+const isoLight = asset('/LACh-Iso-light.svg')
+const isoDark = asset('/LACh-Iso-dark.svg')
 ---
 <header class="topbar print-hide" data-dock data-dock-state="top" data-nav-layout="split">
+  <div
+    class="pointer-events-none absolute inset-0 -z-10 bg-canvas/80 backdrop-blur-xs dark:bg-canvas/85"
+    aria-hidden="true"
+  >
+  </div>
   <div class="topbar__inner">
-    <a class="topbar__brand" href={`#${allSections[0]?.id ?? 'main'}`}>
-      <span class="topbar__brand-mark" aria-hidden="true"><ConstructionMark /></span>
+    <a class="topbar__brand group" href={`#${allSections[0]?.id ?? 'main'}`}>
+      <img
+        class="h-7 w-auto shrink-0 transition-transform duration-300 ease-out group-hover:-rotate-6 sm:h-8 dark:hidden"
+        src={isoLight}
+        alt=""
+        width="918"
+        height="1016"
+        decoding="async"
+      />
+      <img
+        class="hidden h-7 w-auto shrink-0 transition-transform duration-300 ease-out group-hover:-rotate-6 sm:h-8 dark:block"
+        src={isoDark}
+        alt=""
+        width="918"
+        height="1016"
+        decoding="async"
+      />
       <span class="topbar__brand-text">
         {firstName ?? name}<span class="topbar__brand-slash" aria-hidden="true">/</span>{lastName}
       </span>

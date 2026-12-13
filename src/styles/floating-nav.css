@@ -72,18 +72,6 @@
   white-space: nowrap;
 }
 
-.topbar[data-nav-layout="split"] .topbar__brand-mark {
-  width: 1.65rem;
-  height: 1.9rem;
-  flex-shrink: 0;
-  transform: rotate(-6deg);
-  transition: transform 0.4s var(--ease-expo);
-}
-
-.topbar__brand:hover .topbar__brand-mark {
-  transform: rotate(6deg);
-}
-
 .topbar[data-nav-layout="split"] .topbar__nav {
   position: relative;
   display: flex;
@@ -330,11 +318,6 @@ html:not(.js) .topbar__nav a:hover {
     gap: 0.4rem;
     padding: 0.35rem 0.65rem;
     font-size: 0.93rem;
-  }
-
-  .topbar[data-nav-layout="split"] .topbar__brand-mark {
-    width: 1.35rem;
-    height: 1.6rem;
   }
 
   .topbar__brand-text {

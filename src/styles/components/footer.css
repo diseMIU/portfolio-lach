@@ -116,21 +116,23 @@
         letter-spacing: 0.1em;
       }
 
+      .footer__watermark-frame {
+        position: relative;
+        margin-top: clamp(1.5rem, 4vw, 3rem);
+      }
+
       .footer__watermark {
         display: block;
         width: 100%;
         height: auto;
-        margin-top: clamp(1.5rem, 4vw, 3rem);
-        margin-bottom: -0.04em;
-        color: color-mix(in oklab, var(--ink-fg) 14%, transparent);
         user-select: none;
       }
 
-      .footer__watermark text {
-        font-family: var(--font-display);
-        font-size: 200px;
-        letter-spacing: -0.02em;
-        fill: currentColor;
+      .footer__watermark-veil {
+        position: absolute;
+        inset: 0;
+        background: color-mix(in srgb, var(--ink-panel) 58%, transparent);
+        pointer-events: none;
       }
 
       .footer__legal {
@@ -176,7 +178,7 @@
       }
 
       @media print {
-        .footer__watermark,
+        .footer__watermark-frame,
         .footer__top {
           display: none;
         }

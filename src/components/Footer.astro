@@ -1,7 +1,7 @@
 ---
 import Icon from '@/components/ui/Icon.astro'
 import { cv } from '@/data/cv'
-import { allSections, sectionLinks, site, text } from '@/data/site'
+import { allSections, asset, sectionLinks, site, text } from '@/data/site'
 
 const { name, email, url, beian, profiles, location } = cv.basics
 const year = new Date().getFullYear()
@@ -58,9 +58,16 @@ const locationText = [location?.address, location?.region].filter(Boolean).join(
       </div>
     </div>
 
-    <svg class="footer__watermark" viewBox="0 0 1200 190" aria-hidden="true" focusable="false" role="presentation">
-      <text x="0" y="160" textLength="1200" lengthAdjust="spacingAndGlyphs">{name.toUpperCase()}</text>
-    </svg>
+    <div class="footer__watermark-frame">
+      <img
+        class="footer__watermark"
+        src={asset('/LACh-logo-footer.svg')}
+        alt=""
+        aria-hidden="true"
+        decoding="async"
+      />
+      <span class="footer__watermark-veil" aria-hidden="true"></span>
+    </div>
 
     <div class="footer__legal">
       <p class="mono">© {site.footer.copyrightStart}{site.footer.copyrightStart !== year
@@ -84,7 +91,7 @@ const locationText = [location?.address, location?.region].filter(Boolean).join(
         )}
       </div>
     </div>
-    {site.footer.showAttribution && <div class="footer__theme"><a href="https://github.com/MiraHikari/astro-constructivist" target="_blank" rel="noopener noreferrer">{text('site.themeCredit')} ↗</a><span>{text('site.attribution')}</span><a href={`#${allSections[0]?.id ?? 'main'}`}>{text('site.backToTop')} ↑</a></div>}
+    {site.footer.showAttribution && <div class="footer__theme"><span>{text('site.attribution')}</span><a href={`#${allSections[0]?.id ?? 'main'}`}>{text('site.backToTop')} ↑</a></div>}
   </div>
 </footer>
 

@@ -33,7 +33,9 @@ const components = {
     const Component = components[item.id]
     return (
       <>
-        {index > 0 && site.features.sectionTransitions && <SectionTransition target={item.id} index={item.index} label={item.label} />}
+        {index > 0 && site.features.sectionTransitions && (
+          <SectionTransition target={item.id} index={item.index} label={item.label} />
+        )}
         <Component />
         {item.id === 'top' && site.features.marquee && cv.hero.marquee.length > 0 && <Marquee items={cv.hero.marquee} speed={34} />}
       </>

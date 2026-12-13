@@ -143,8 +143,6 @@ html.loader-active .site-loader__skip {
   gap: 0.18em;
 }
 
-.site-loader__signature { width: 0.9em; flex-shrink: 0; }
-
 .site-loader__footer {
   bottom: 1.75rem;
   min-height: 3rem;

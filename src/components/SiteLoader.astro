@@ -1,9 +1,9 @@
 ---
-import ConstructionMark from '@/components/ConstructionMark.astro'
-import { site, text } from '@/data/site'
+import { asset, site, text } from '@/data/site'
 import '../styles/loader.css'
 
 const { colors, label, minimumDuration, maxWait } = site.loader
+const wordmark = asset('/LACh-logo-light.svg')
 const plates = [
   ...colors.slice(1),
   colors[0]!,
@@ -88,7 +88,12 @@ const onFinal = (lightness + 0.05) / 0.05 >= 1.05 / (lightness + 0.05)
     <span class="site-loader__brand">{label}</span>
     <span class="site-loader__register" aria-hidden="true">01 / {String(plates.length).padStart(2, '0')}</span>
   </div>
-  <div class="site-loader__wordmark" aria-hidden="true"><span class="site-loader__signature"><ConstructionMark /></span><span>{label}</span></div>
+  <div class="site-loader__wordmark" aria-hidden="true">
+    <span
+      class="block aspect-[813/249] w-[min(76vw,36rem)] max-w-full bg-current"
+      style={`-webkit-mask-image: url("${wordmark}"); mask-image: url("${wordmark}"); -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; mask-mode: alpha;`}
+    ></span>
+  </div>
   <div class="site-loader__footer">
     <p class="site-loader__status" role="status" aria-live="polite" data-loader-status>{text('loader.loading')}</p>
     <span class="site-loader__marks" aria-hidden="true">{plates.map((color, index) => <span style={`--mark-color: ${color}; --mark-index: ${index}`}></span>)}</span>
