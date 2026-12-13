@@ -36,3 +36,4 @@ playwright-report/
 
 # Local development handoff
 HANDOFF.md
+.stacki/
