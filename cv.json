@@ -1,8 +1,8 @@
 {
   "$schema": "./cv.schema.json",
   "site": {
-    "url": "https://mirahikari.github.io",
-    "base": "/astro-constructivist/",
+    "url": "https://portfolio-lach.vercel.app",
+    "base": "/",
     "lang": "en",
     "locale": "en_US",
     "timeZone": "Europe/London",
@@ -60,7 +60,7 @@
     "label": "Designer & Developer",
     "image": "/demo/avatar.svg",
     "email": "hello@example.com",
-    "url": "https://mirahikari.github.io/astro-constructivist/",
+    "url": "https://portfolio-lach.vercel.app",
     "summary": "An independent designer and developer exploring the space between clear systems and expressive interfaces. This fictional profile demonstrates the Constructa theme; every word, image, link and section is configurable in one JSON file.",
     "theme": "red",
     "location": {
